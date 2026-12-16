@@ -1,0 +1,32 @@
+CAPTURAS DE LA CARPETA images/
+================================
+
+Estas capturas YA ESTÁN incluidas (extraídas de tu PDF):
+
+  [OK] 01-preparacion-copiar-zip.png
+  [OK] 02-preparacion-unzip.png
+  [OK] 03-preparacion-deploy.png
+  [OK] 04-reconocimiento-ping.png
+  [OK] 05-reconocimiento-nmap.png
+  [OK] 06-web-descarga-imagen.png
+  [OK] 07-estegano-exiftool-1.png
+  [OK] 08-estegano-exiftool-2.png
+  [OK] 09-gobuster-1.png
+  [OK] 10-gobuster-legacy.png
+  [OK] 11-strings-1.png
+  [OK] 12-strings-flag.png
+  [OK] 13-flag-grep.png
+  [OK] 14-file-elf.png
+
+FALTAN estas (tu PDF no incluía captura de la parte de SSH ni de la escalada).
+Haz la captura en tu terminal y guárdala con EXACTAMENTE estos nombres:
+
+  [ ] 15-ssh-hydra.png    -> salida de hydra + el 'ssh legacy@172.17.0.2'
+  [ ] 16-privesc-root.png -> 'sudo -l', 'sudo /usr/bin/env /bin/sh' e 'id' (uid=0)
+
+Si no quieres añadirlas, borra en el README.md las dos líneas:
+  ![SSH hydra](images/15-ssh-hydra.png)
+  ![Privesc root](images/16-privesc-root.png)
+y el writeup se verá perfecto igualmente (los comandos y explicaciones ya están).
+
+Puedes borrar este archivo .txt antes de subir a GitHub si quieres.
